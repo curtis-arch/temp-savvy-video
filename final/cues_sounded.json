@@ -1,0 +1,62 @@
+[
+ {
+  "t": 0,
+  "sound": "score",
+  "gain_db": 0
+ },
+ {
+  "t": 0,
+  "sound": "amb_exterior",
+  "gain_db": 12
+ },
+ {
+  "t": 19.5,
+  "sound": "amb_interior_muffled",
+  "gain_db": 4
+ },
+ {
+  "t": 2.9,
+  "sound": "car_approach_stop",
+  "gain_db": 3
+ },
+ {
+  "t": 10.3,
+  "sound": "car_door_open",
+  "gain_db": -9
+ },
+ {
+  "t": 11.0,
+  "sound": "heels_stepout",
+  "gain_db": -11
+ },
+ {
+  "t": 15.05,
+  "sound": "heels_walk",
+  "gain_db": -9
+ },
+ {
+  "t": 18.1,
+  "sound": "heels_at_door",
+  "gain_db": -12
+ },
+ {
+  "t": 18.75,
+  "sound": "front_door",
+  "gain_db": 6
+ },
+ {
+  "t": 18.71,
+  "sound": "bloom_transition",
+  "gain_db": -11
+ },
+ {
+  "t": 18.7,
+  "sound": "keys_on_counter",
+  "gain_db": 5
+ },
+ {
+  "t": 24.3,
+  "sound": "wine_swirl",
+  "gain_db": -2
+ }
+]
